@@ -24,4 +24,4 @@ jobs:
           context: .
           platforms: linux/amd64
           push: true
-          tags: hajihujin/northflank:latest
+          tags: hajihujin/nfsub:latest
