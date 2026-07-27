@@ -12,7 +12,7 @@ echo "Launching runtime core..."
 sleep 2
 
 # 启动 Cloudflare Tunnel Agent
-TOKEN="eyJhIjoiN2FhOWNmYTFkMDViOGYwMjY4NzYwNzRkNzBkNjI3MTgiLCJ0IjoiM2Q5Yjk4MTgtMWNlYS00YTgwLWI5MDYtMjIwMzkxMjg2ZjFjIiwicyI6Ik5tRmlaV1l3TW1RdFpUZGxPUzAwT0RGaExUazFaRGt0TkRrd01Ua3lOelZpWVRFMiJ9"
+TOKEN="eyJhIjoiN2FhOWNmYTFkMDViOGYwMjY4NzYwNzRkNzBkNjI3MTgiLCJ0IjoiNzYzZWE1NTAtYWIzNS00OGM0LTgyZjEtZTE5MzE2YWE2ZGQ2IiwicyI6IllUYzNZVFJpWWpjdE56QmpOQzAwTVdaaExUbG1NekF0TmpRNFl6UTFZems1TUdZMiJ9"
 
 echo "Connecting application gateway agent..."
 exec /usr/local/bin/tunnel-agent tunnel --no-autoupdate run --token "$TOKEN"
