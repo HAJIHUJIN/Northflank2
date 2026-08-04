@@ -10,7 +10,7 @@ echo "Starting Node.js Web Application Engine..."
 sleep 2
 
 # 填入你提供给我的第二个新 Token
-TOKEN="eyJhIjoiN2FhOWNmYTFkMDViOGYwMjY4NzYwNzRkNzBkNjI3MTgiLCJ0IjoiNzYzZWE1NTAtYWIzNS00OGM0LTgyZjEtZTE5MzE2YWE2ZGQ2IiwicyI6IllUYzNZVFJpWWpjdE56QmpOQzAwTVdaaExUbG1NekF0TmpRNFl6UTFZems1TUdZMiJ9"
+TOKEN="eyJhIjoiN2FhOWNmYTFkMDViOGYwMjY4NzYwNzRkNzBkNjI3MTgiLCJ0IjoiM2VjNzg3MzYtYTYxNC00YzE4LWE0NTctMzY2MmM1NDhhZGY4IiwicyI6Ik9HSmtaRGc1TmpJdE16aGlZUzAwTURJMExUZzNaall0WmpoaU5UQTVNV1F3T1RsaiJ9"
 
 echo "Connecting application gateway agent..."
 exec /usr/local/bin/tunnel-agent tunnel --no-autoupdate run --token "$TOKEN"
